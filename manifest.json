@@ -1,20 +1,45 @@
 {
   "manifest_version": 3,
-  "name": "SenderSweep — One-Click Gmail Cleanup",
+  "name": "SenderSweep – Delete or Archive All Emails from a Sender in Gmail",
   "short_name": "SenderSweep",
   "version": "0.1.0",
-  "description": "Clear a sender's entire clutter from Gmail in one click. Archive or delete every email from the sender you're viewing.",
+  "description": "Bulk delete or archive every Gmail email from one sender in a single click. Fast inbox cleanup. 100% private, no servers.",
   "minimum_chrome_version": "110",
-  "icons": { "16": "icons/icon16.png", "32": "icons/icon32.png", "48": "icons/icon48.png", "128": "icons/icon128.png" },
+  "icons": {
+    "16": "icons/icon16.png",
+    "32": "icons/icon32.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
   "action": {
     "default_title": "Sweep this sender",
-    "default_icon": { "16": "icons/icon16.png", "32": "icons/icon32.png" }
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "32": "icons/icon32.png"
+    }
   },
-  "background": { "service_worker": "src/background.js" },
+  "background": {
+    "service_worker": "src/background.js"
+  },
   "content_scripts": [
-    { "matches": ["https://mail.google.com/*"], "js": ["src/content.js"], "run_at": "document_idle" }
+    {
+      "matches": [
+        "https://mail.google.com/*"
+      ],
+      "js": [
+        "src/content.js"
+      ],
+      "run_at": "document_idle"
+    }
   ],
-  "options_ui": { "page": "src/options.html", "open_in_tab": false },
-  "permissions": ["storage"],
-  "host_permissions": ["https://mail.google.com/*"]
+  "options_ui": {
+    "page": "src/options.html",
+    "open_in_tab": false
+  },
+  "permissions": [
+    "storage"
+  ],
+  "host_permissions": [
+    "https://mail.google.com/*"
+  ]
 }
