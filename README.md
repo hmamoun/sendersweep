@@ -19,7 +19,7 @@ Newsletters. Promotions. Notifications. Receipts. You clear one email, and twent
 | ⚡ **One-click bulk cleanup** | Removes all emails from a sender, not just the visible page |
 | 🎯 **Sender-precise** | Targets only the address you're viewing |
 | 🛡️ **Safe by default** | Archive is the default; Delete goes to Trash (recoverable for 30 days) |
-| 🧠 **Context-aware** | The icon activates only when you're on an opened or selected Gmail email |
+| 🧠 **Context-aware** | Acts only on an opened or selected Gmail email, and tells you what to do otherwise |
 | 🔒 **100% private** | Runs entirely in your browser. No servers, no analytics, no tracking |
 | 🪶 **Lightweight** | Two permissions, zero dependencies, open source |
 
@@ -47,7 +47,7 @@ Pick Archive or Delete any time: right-click the icon → **Options**.
 
 **Does it read my emails?** No. It reads only the sender address on the page you're viewing to run a Gmail search. Nothing is stored or sent anywhere. See [PRIVACY.md](PRIVACY.md).
 
-**Why is the icon greyed out?** It's active only on an opened or selected Gmail email, so you never click it by accident.
+**Nothing happened when I clicked?** Open or select an email in Gmail first; SenderSweep only acts on the sender you are viewing.
 
 **Does it work with Google Workspace accounts?** It works with the standard Gmail web interface at `mail.google.com`.
 

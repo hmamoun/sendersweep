@@ -20,7 +20,7 @@ SenderSweep deletes or archives every email from a sender in one click. Open any
 WHY PEOPLE LOVE IT
 ✔ One click, whole sender — not just the visible page
 ✔ Archive (safe default) or Delete — you choose
-✔ Only active on a Gmail email, so you never click by accident
+✔ Acts only on a Gmail email you have open or selected, so it never touches anything by accident
 ✔ Deleted emails go to Trash and stay recoverable for 30 days
 ✔ 100% private: runs in your browser, no servers, no tracking
 ✔ Lightweight and open source: two permissions, zero dependencies

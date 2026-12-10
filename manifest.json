@@ -37,7 +37,8 @@
     "open_in_tab": false
   },
   "permissions": [
-    "storage"
+    "storage",
+    "scripting"
   ],
   "host_permissions": [
     "https://mail.google.com/*"

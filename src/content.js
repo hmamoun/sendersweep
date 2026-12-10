@@ -103,7 +103,7 @@
   async function sweep() {
     if (busy) return;
     const sender = currentSender();
-    if (!sender) return toast("Open or select an email first.", "error");
+    if (!sender) return toast("Open or select an email in Gmail first, then click SenderSweep.", "error");
 
     busy = true;
     try {
